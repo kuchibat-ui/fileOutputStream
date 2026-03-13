@@ -4,6 +4,7 @@ import java.io.IOException;
 
 public class Main {
     public static void main(String[] args) {
+        String test;
         String txt = "hi all\n";
         try {
             FileOutputStream outputStream = new FileOutputStream("D:\\test.txt", true);  // для записи в файл ,
